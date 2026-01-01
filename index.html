@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ProAuto Workshop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav>
+    <h1>ProAuto Workshop</h1>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#appointment">Book Appointment</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="hero">
+    <h2>Your Trusted Auto Repair Experts</h2>
+    <p>Fast, Reliable, and Affordable Auto Services</p>
+    <a href="#services" class="btn">Our Services</a>
+  </div>
+</header>
+
+<section id="services" class="services">
+  <h2>Our Services</h2>
+  <div class="service-list" id="serviceList">
+    <!-- Services will be injected here -->
+  </div>
+</section>
+
+<section id="appointment" class="appointment">
+  <h2>Book an Appointment</h2>
+  <form id="appointmentForm">
+    <input type="text" id="name" placeholder="Your Name" required>
+    <input type="email" id="email" placeholder="Your Email" required>
+    <input type="text" id="car" placeholder="Car Model" required>
+    <input type="date" id="date" required>
+    <button type="submit" class="btn">Book Now</button>
+  </form>
+  <p id="formMessage"></p>
+</section>
+
+<footer id="contact">
+  <p>Contact us: info@proautoworkshop.com | +234 801 234 5678</p>
+  <p>© 2026 ProAuto Workshop. All Rights Reserved.</p>
+</footer>
+
+<section class="testimonials">
+  <h2>What Our Customers Say</h2>
+
+  <div class="testimonial-slider">
+    <div class="testimonial active">
+      <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Customer">
+      <p>
+        “ProAuto Workshop fixed my engine perfectly. Fast service and very professional staff. Highly recommended!”
+      </p>
+      <h4>— Michael Johnson</h4>
+    </div>
+
+    <div class="testimonial">
+      <img src="https://randomuser.me/api/portraits/women/45.jpg" alt="Customer">
+      <p>
+        “Best auto repair service I’ve used. Affordable prices and excellent customer care.”
+      </p>
+      <h4>— Sarah Williams</h4>
+    </div>
+
+    <div class="testimonial">
+      <img src="https://randomuser.me/api/portraits/men/54.jpg" alt="Customer">
+      <p>
+        “They repaired my brakes and AC within a day. Clean workshop and skilled mechanics.”
+      </p>
+      <h4>— Daniel Okafor</h4>
+    </div>
+  </div>
+
+  <div class="slider-dots">
+    <span class="dot active"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+  </div>
+</section>
+
+<!-- WhatsApp Book Now Button -->
+<a
+  href="https://wa.me/2348012345678?text=Hello%20ProAuto%20Workshop,%20I%20want%20to%20book%20an%20auto%20repair%20appointment."
+  class="whatsapp-float"
+  target="_blank"
+  title="Book on WhatsApp"
+>
+  <img
+    src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
+    alt="WhatsApp"
+  />
+</a>
+
+<section class="map-section">
+  <h2>Find Our Workshop</h2>
+
+  <div class="map-container">
+    <iframe
+      src="https://www.google.com/maps?q=Auto%20Repair%20Workshop%20Lagos&output=embed"
+      allowfullscreen=""
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div>
+
+  <p class="map-note">
+    📍 Visit us today for fast and reliable auto repair services.
+  </p>
+</section>
+
+<section class="reviews">
+  <h2>Customer Reviews</h2>
+
+  <div class="rating-summary">
+    <span class="rating-number">4.8</span>
+    <div class="stars">
+      ★★★★★
+    </div>
+    <p>Based on 128 Google Reviews</p>
+  </div>
+
+  <div class="review-list">
+    <div class="review">
+      <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="Customer">
+      <div>
+        <h4>Chinedu Okafor</h4>
+        <div class="stars">★★★★★</div>
+        <p>
+          Excellent service! My car engine was fixed the same day. Very professional mechanics.
+        </p>
+      </div>
+    </div>
+
+    <div class="review">
+      <img src="https://randomuser.me/api/portraits/women/32.jpg" alt="Customer">
+      <div>
+        <h4>Blessing Adebayo</h4>
+        <div class="stars">★★★★★</div>
+        <p>
+          Affordable prices and honest diagnosis. I highly recommend ProAuto Workshop.
+        </p>
+      </div>
+    </div>
+
+    <div class="review">
+      <img src="https://randomuser.me/api/portraits/men/61.jpg" alt="Customer">
+      <div>
+        <h4>Ibrahim Musa</h4>
+        <div class="stars">★★★★☆</div>
+        <p>
+          Very good service and clean workshop. Customer service was excellent.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="team">
+  <h2>Meet Our Expert Mechanics</h2>
+
+  <div class="team-grid">
+    <div class="team-member">
+      <img src="images/Engr. Samuel Ade.jpeg" alt="Mechanic">
+      <h3>Engr. Samuel Ade</h3>
+      <p class="role">Chief Auto Mechanic</p>
+      <span class="badge">12+ Years Experience</span>
+    </div>
+
+    <div class="team-member">
+      <img src="images/Chukwuemeka Obi.jpeg" alt="Mechanic">
+      <h3>Chukwuemeka Obi</h3>
+      <p class="role">Engine Specialist</p>
+      <span class="badge">8+ Years Experience</span>
+    </div>
+
+    <div class="team-member">
+      <img src="images/Abdul Musa.jpeg" alt="Mechanic">
+      <h3>Abdul Musa</h3>
+      <p class="role">Electrical & AC Expert</p>
+      <span class="badge">10+ Years Experience</span>
+    </div>
+
+    <div class="team-member">
+      <img src="images/Blessing Johnson.jpeg" alt="Mechanic">
+      <h3>Blessing Johnson</h3>
+      <p class="role">Service Advisor</p>
+      <span class="badge">6+ Years Experience</span>
+    </div>
+  </div>
+</section>
+
+<section class="pricing">
+  <h2>Service Pricing</h2>
+  <p class="pricing-note">
+    Transparent pricing – no hidden charges
+  </p>
+
+  <div class="pricing-grid">
+
+    <div class="price-card">
+      <h3>Oil Change</h3>
+      <p class="price">₦15,000</p>
+      <ul>
+        <li>Engine oil replacement</li>
+        <li>Oil filter check</li>
+        <li>Basic inspection</li>
+      </ul>
+      <a href="#appointment" class="btn">Book Now</a>
+    </div>
+
+    <div class="price-card featured">
+      <h3>Engine Diagnostics</h3>
+      <p class="price">₦25,000</p>
+      <ul>
+        <li>Full engine scan</li>
+        <li>Error code diagnosis</li>
+        <li>Repair recommendation</li>
+      </ul>
+      <a href="#appointment" class="btn">Book Now</a>
+    </div>
+
+    <div class="price-card">
+      <h3>Brake Service</h3>
+      <p class="price">₦20,000</p>
+      <ul>
+        <li>Brake inspection</li>
+        <li>Pad adjustment</li>
+        <li>Safety testing</li>
+      </ul>
+      <a href="#appointment" class="btn">Book Now</a>
+    </div>
+
+    <div class="price-card">
+      <h3>AC Repair</h3>
+      <p class="price">₦30,000</p>
+      <ul>
+        <li>Gas refill</li>
+        <li>Cooling test</li>
+        <li>Leak inspection</li>
+      </ul>
+      <a href="#appointment" class="btn">Book Now</a>
+    </div>
+
+  </div>
+</section>
+
+<section class="booking">
+  <h2>Book an Appointment</h2>
+  <p class="booking-note">Choose your service, date, and preferred time</p>
+
+  <form id="bookingForm" class="booking-form">
+    <input type="text" id="customerName" placeholder="Your Full Name" required>
+
+    <input type="tel" id="phone" placeholder="Phone Number" required>
+
+    <select id="service" required>
+      <option value="">Select Service</option>
+      <option>Oil Change</option>
+      <option>Engine Diagnostics</option>
+      <option>Brake Service</option>
+      <option>AC Repair</option>
+      <option>General Maintenance</option>
+    </select>
+
+    <input type="date" id="bookingDate" required>
+
+    <select id="timeSlot" required>
+      <option value="">Select Time</option>
+      <option>09:00 AM</option>
+      <option>10:00 AM</option>
+      <option>11:00 AM</option>
+      <option>12:00 PM</option>
+      <option>01:00 PM</option>
+      <option>02:00 PM</option>
+      <option>03:00 PM</option>
+      <option>04:00 PM</option>
+    </select>
+
+    <button type="submit" class="btn">Confirm Booking</button>
+  </form>
+
+  <div id="bookingResult" class="booking-result"></div>
+</section>
+
+<script type="text/javascript" src="https://cdn.emailjs.com/dist/email.min.js"></script>
+<script type="text/javascript">
+   (function(){
+       emailjs.init("YOUR_PUBLIC_KEY"); // Replace with your EmailJS public key
+   })();
+</script>
+
+
+
+
+
+
+
+
+
+
+
+<script src="script.js"></script>
+</body>
+</html>
